@@ -12,4 +12,3 @@ One of them can send the data as an Excel attachment, useful when a query return
 
 - [GitHub](https://github.com/Ramiriz-Leal?tab=repositories)
 - [Linkedin](https://www.linkedin.com/in/ramiriz-leal/)
-- [Instagram](https://instagram.com/ramiriz.js?igshid=MjEwN2IyYWYwYw==)
